@@ -1,0 +1,17 @@
+{
+  "short_name": "Fit & Flourish",
+  "name": "Fit and Flourish Experience",
+  "description": "Own Your Light. A holistic wellness and personal growth movement.",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3B2314",
+  "background_color": "#FBF6EC",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
